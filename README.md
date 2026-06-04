@@ -145,20 +145,6 @@ Personal portfolio showcasing projects and skills.
 
 </td>
 
-<td width="20%" align="center">
-
-### 🍔 Food Express
-
-<a href="https://foodexpresslive.netlify.app/" target="_blank">
-  <img src="./assets/FoodExpress.png" width="100%" alt="Food Express"/>
-</a>
-
-<br><br>
-
-Online Food Express website Discover the Best Food & Drinks Near You.
-
-</td>
-
 </tr>
 </table>
 
