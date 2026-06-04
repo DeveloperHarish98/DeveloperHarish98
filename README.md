@@ -72,81 +72,99 @@ growth of the organization.<br>
 
 ### 🚀 Deployed Projects & Products
 
+<div style="width:100%; overflow-x:auto; white-space:nowrap;">
+
 <table>
 <tr>
 
-<td width="20%" align="center">
+<td width="210px" align="center">
 
-### 🚌 Busotrip
+<h4>🚌 Busotrip</h4>
 
 <a href="https://busotrip.netlify.app/login" target="_blank">
-  <img src="./assets/Busotrip.png" width="100%" alt="Busotrip"/>
+  <img src="./assets/Busotrip.png" width="190px" alt="Busotrip"/>
 </a>
 
-<br><br>
+<br>
 
-Full-stack Advanced Bus Ticket Booking Application.
+Bus Ticket Booking App
 
 </td>
 
-<td width="20%" align="center">
+<td width="210px" align="center">
 
-### 🤖 UniBot Pro
+<h4>🤖 UniBot Pro</h4>
 
 <a href="https://unibot-pro.onrender.com/login" target="_blank">
-  <img src="./assets/UniBot Pro.png" width="100%" alt="UniBot Pro"/>
+  <img src="./assets/UniBot Pro.png" width="190px" alt="UniBot Pro"/>
 </a>
 
-<br><br>
+<br>
 
-AI-powered platform with smart assistant features.
+AI Assistant Platform
 
 </td>
 
-<td width="20%" align="center">
+<td width="210px" align="center">
 
-### 🎵 Music Player
+<h4>🎵 Music Player</h4>
 
 <a href="https://myitspotify.netlify.app/" target="_blank">
-  <img src="./assets/ItSpotify.png" width="100%" alt="Music Player"/>
+  <img src="./assets/ItSpotify.png" width="190px" alt="Music Player"/>
 </a>
 
-<br><br>
+<br>
 
-Responsive Spotify-inspired music streaming app.
+Spotify Inspired UI
 
 </td>
 
-<td width="20%" align="center">
+<td width="210px" align="center">
 
-### 🧠 RAG ChatBot
+<h4>🧠 RAG ChatBot</h4>
 
 <a href="https://huggingface.co/spaces/HarishDubey98/RAG_Chatbot" target="_blank">
-  <img src="./assets/RAG Chat Bot.png" width="100%" alt="RAG ChatBot"/>
+  <img src="./assets/RAG Chat Bot.png" width="190px" alt="RAG ChatBot"/>
 </a>
 
-<br><br>
+<br>
 
-RAG-based AI chatbot with document upload support.
+RAG AI Chatbot
 
 </td>
 
-<td width="20%" align="center">
+<td width="210px" align="center">
 
-### 🌐 Workfolio
+<h4>🌐 Workfolio</h4>
 
 <a href="https://harishdubeyofficial.netlify.app/" target="_blank">
-  <img src="./assets/Workfolio.png" width="100%" alt="Workfolio"/>
+  <img src="./assets/Workfolio.png" width="190px" alt="Workfolio"/>
 </a>
 
-<br><br>
+<br>
 
-Personal portfolio showcasing projects and skills.
+Personal Portfolio
+
+</td>
+
+<td width="210px" align="center">
+
+<h4>🍔 Food Express</h4>
+
+<a href="https://foodexpresslive.netlify.app/" target="_blank">
+  <img src="./assets/FoodExpress.png" width="190px" alt="Food Express"/>
+</a>
+
+<br>
+
+Food Ordering Platform
 
 </td>
 
 </tr>
 </table>
+
+</div>
 
 ---
 
