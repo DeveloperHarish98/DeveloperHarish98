@@ -109,7 +109,7 @@ AI Assistant Platform
 
 <h4>🎵 Music Player</h4>
 
-<a href="https://myitspotify.netlify.app/" target="_blank">
+<a href="https://itsspotify.netlify.app/" target="_blank">
   <img src="./assets/ItSpotify.png" width="190px" alt="Music Player"/>
 </a>
 
