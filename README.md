@@ -123,7 +123,7 @@ Spotify Inspired UI
 
 <h4>🧠 RAG ChatBot</h4>
 
-<a href="https://huggingface.co/spaces/HarishDubey98/RAG_Chatbot" target="_blank">
+<a href="https://ragchatbot-work.streamlit.app/" target="_blank">
   <img src="./assets/RAG Chat Bot.png" width="190px" alt="RAG ChatBot"/>
 </a>
 
